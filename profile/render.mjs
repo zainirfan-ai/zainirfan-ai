@@ -87,36 +87,52 @@ async function renderHeader({ config, theme, mode, photoGrid }) {
   const cycle = "12s";
   const ramp = buildShadeRamp(theme.squares, 7);
 
-  // Portrait grid (40x40)
-  const pSize = 40;
-  const pCell = 7.4;
-  const pGap = 1.1;
+  // Portrait grid (64x64, same outer frame size as 40x40)
+  const pSize = photoGrid.length;
+  const pTotalTarget = 338.9;
+  const pGap = 0.7;
+  const pCell = Number(((pTotalTarget - (pSize - 1) * pGap) / pSize).toFixed(2));
   const pTotal = pSize * pCell + (pSize - 1) * pGap;
   const pX = 48;
   const pY = Math.round((H - pTotal) / 2);
 
-  const portraitRects = [];
+  // Dark mode: lift the lowest visible shade slightly above the empty background (#24100F)
+  // so the dark jacket and hair silhouette never disappear.
+  const darkRamp =
+    mode === "dark"
+      ? buildShadeRamp(["#24100F", "#6E141A", "#A81820", "#E1141A", "#FF6B6F"], 7)
+      : ramp;
+
+  // Group opaque pixels into 24 diagonal wave classes for silky smooth CSS animation
+  const waveCount = 24;
+  const waveCss = Array.from({ length: waveCount }, (_, i) => {
+    const delay = ((i / (waveCount - 1)) * 1.9).toFixed(2);
+    return `    .pw${i}{animation-delay:${delay}s}`;
+  }).join("\n");
+
+  const portraitBgRects = [];
+  const portraitFgRects = [];
   for (let r = 0; r < pSize; r++) {
     for (let c = 0; c < pSize; c++) {
-      const level = photoGrid[r][c]; // 0 = bg, 1..7 = lightest..darkest
-      const x = (pX + c * (pCell + pGap)).toFixed(2);
-      const y = (pY + r * (pCell + pGap)).toFixed(2);
+      const level = photoGrid[r][c]; // 0 = transparent bg, 1..7 = lightest..darkest
+      const x = (pX + c * (pCell + pGap)).toFixed(1);
+      const y = (pY + r * (pCell + pGap)).toFixed(1);
 
-      let fill = theme.squares[0];
-      let opacity = mode === "light" ? "0.42" : "0.35";
-      if (level > 0) {
-        // Light mode: darker face features -> darker crimson (ramp[0..6] from light to dark)
-        // Dark mode: theme.squares goes dark->bright, so flip index so bright skin -> bright coral/red
+      if (level === 0) {
+        portraitBgRects.push(`<rect x="${x}" y="${y}" width="${pCell}" height="${pCell}" rx="1"/>`);
+      } else {
+        // Light mode: darker features -> darker crimson (ramp[0..6])
+        // Dark mode: flipped so bright skin pops & darkest jacket stays clearly visible (darkRamp[0..6])
         const idx = mode === "light" ? level - 1 : 7 - level;
-        fill = ramp[idx];
-        opacity = "1";
+        const fill = mode === "light" ? ramp[idx] : darkRamp[idx];
+        const wave = Math.min(
+          waveCount - 1,
+          Math.floor(((r + c) / (pSize * 2 - 2)) * waveCount),
+        );
+        portraitFgRects.push(
+          `<rect class="p-sq pw${wave}" x="${x}" y="${y}" width="${pCell}" height="${pCell}" rx="1" fill="${fill}"/>`,
+        );
       }
-
-      const diag = r + c;
-      const delay = ((diag / (pSize * 2 - 2)) * 2.1).toFixed(3);
-      portraitRects.push(
-        `    <rect class="sq p-sq" x="${x}" y="${y}" width="${pCell}" height="${pCell}" rx="1.6" fill="${fill}" fill-opacity="${opacity}" style="animation-delay:${delay}s"/>`,
-      );
     }
   }
 
@@ -177,6 +193,7 @@ async function renderHeader({ config, theme, mode, photoGrid }) {
       transform-origin: center;
       animation: popInOut ${cycle} ease-in-out infinite;
     }
+${waveCss}
     .n-bg {
       transform-box: fill-box;
       transform-origin: center;
@@ -235,8 +252,11 @@ async function renderHeader({ config, theme, mode, photoGrid }) {
 
   <!-- Portrait Frame -->
   <rect x="${pX - 10}" y="${pY - 10}" width="${(pTotal + 20).toFixed(1)}" height="${(pTotal + 20).toFixed(1)}" rx="12" fill="none" stroke="${theme.border}" stroke-width="1.2"/>
+  <g fill="${theme.squares[0]}" fill-opacity="${mode === "light" ? "0.42" : "0.28"}">
+    ${portraitBgRects.join("")}
+  </g>
   <g>
-${portraitRects.join("\n")}
+    ${portraitFgRects.join("")}
   </g>
 
   <!-- Divider -->
@@ -1122,7 +1142,7 @@ async function main() {
 
   const isSample = data.source !== "github";
   const photoPath = path.resolve(rootDir, config.photo);
-  const photoGrid = await buildPhotoGrid(photoPath, 40);
+  const photoGrid = await buildPhotoGrid(photoPath, 64);
 
   await fs.mkdir(cardsDir, { recursive: true });
 
