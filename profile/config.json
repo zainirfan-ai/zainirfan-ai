@@ -1,0 +1,114 @@
+{
+  "username": "zainirfan-ai",
+  "name": "ZAIN",
+  "role": "Full-stack web developer, SEO specialist and AI automation builder",
+  "location": "Karachi, Pakistan",
+  "photo": "zain-picture.jpeg",
+  "about": [
+    {
+      "message": "Building BizPilot, an AI business assistant for small shops",
+      "date": "today"
+    },
+    {
+      "message": "Learning MongoDB",
+      "date": "this week"
+    },
+    {
+      "message": "Built ChappalHub, a footwear e-commerce site with Node and Express",
+      "date": "2026"
+    },
+    {
+      "message": "Started an internship at TriA Tech Solution",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Express", "slug": "express" },
+    { "name": "HTML", "slug": "html5" },
+    { "name": "CSS", "slug": "css" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "Supabase", "slug": "supabase" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "Python", "slug": "python" },
+    { "name": "n8n", "slug": "n8n" },
+    { "name": "Vercel", "slug": "vercel" },
+    { "name": "Ahrefs", "slug": "ahrefs" },
+    { "name": "Screaming Frog", "slug": "screamingfrog" }
+  ],
+  "projects": [
+    {
+      "name": "BizPilot",
+      "url": "https://github.com/zainirfan-ai/BizPilot",
+      "description": "An AI business assistant for small retail shops",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Supabase", "AI"]
+    },
+    {
+      "name": "profolio-site",
+      "url": "https://github.com/zainirfan-ai/profolio-site",
+      "description": "My personal portfolio website",
+      "language": "HTML",
+      "tags": ["portfolio", "web"]
+    },
+    {
+      "name": "clothing-shop",
+      "url": "https://github.com/zainirfan-ai/clothing-shop",
+      "description": "A website for a clothing shop",
+      "language": "HTML",
+      "tags": ["web", "e-commerce"]
+    },
+    {
+      "name": "web-development-course",
+      "url": "https://github.com/zainirfan-ai/web-development-course",
+      "description": "Learning full stack web development from scratch",
+      "language": "HTML",
+      "tags": ["learning", "full stack"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@zainirfan_ai",
+      "url": "https://instagram.com/zainirfan_ai",
+      "slug": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "zainirfan-ai",
+      "url": "https://github.com/zainirfan-ai",
+      "slug": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/zainirfan-ai",
+      "url": "https://linkedin.com/in/zainirfan-ai",
+      "slug": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "zainirfan925@gmail.com",
+      "url": "mailto:zainirfan925@gmail.com",
+      "slug": "gmail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

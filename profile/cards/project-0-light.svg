@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 208" width="630" height="208" role="img" aria-label="BizPilot - An AI business assistant for small retail shops">
+  <title>BizPilot - An AI business assistant for small retail shops</title>
+  <style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url(data:font/woff2;base64,d09GMgABAAAAAAQUABAAAAAACDAAAAO7AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwAbBEICoQ0g1ILGgABNgIkAzAEIAWERgcgDAcbnAbIrgNsY4TWD5GoQ4dmWEtx5agrF9aakowXPq7HBf/f7/e69rnvvwChysTlywCRJVAsySK2tZ1qJFWLKKvJ0d/b5QvkvZz8jwjIf9Cugwqe3tOzgtp0RSrywHMs/2U/j7JVcGo0bZbNpwscpfoBroAu+h+gH3bunU7D09/8R6N1r4vtWiVVCNXGXFwl5ed/YZn//1fTf2d2G8Cth4F3oowHa6dGo5WW3aJ2CyiDdbOJCiwMqBNIJ9OcAub8zp+xk4lZTq5cc3LjmZN99SAIRAIAY8SRgDAiEC5To7SFpf5xyOUB/gMgEC4oKN15P3G6wqWgGGhjrY+AfPxHAJbp9GItAblADA8g9BafEXG84GDwPgHYo9sBtMhm7UKBSmAIUwPlb9I8B8Bjcm2H/vx7BddVcS6kff0G1rIPQK4sIqEMJEoHhdIfDiJcGjB1u5JIi0ESZXLEArEAIGAARe0+2A6wfwAMOJAog0CiTIOAeKUymFxBw6ISSJztAdiWwbfpqvPd/qlDOwlMZwfEAIgEkHpXLgFPeiSCZscGiFWmCe5LYWFRYeEx8dEJ4ZERgYiNj9VzwvX09RXvN/qWtTdEU2ggTOlwcy8HFOHCFWURRD3eK814qz2icEN5rZkBQUr01yA1rC9YfUaDOR5xMLLhwdUoPyUwkVYUoxlmHofaM+Kps9raOt+mrU8Z1V29cmNm5ZrCMOTwORYiqIcKR23fEyX/M1N4HR3odPtoHQY6P53aXOvtbW4ct/UItafC5O9E8GdyCfqvP2vS8uvDnJ00rNYOWz4eZ4cUza3NNzR1vH7fbF8OnuTZ5ZC5sws/1MApw04CmfucWDAy8pYTswCR5empgdIz+rUuv209Nmg6pw1eNXdWp+602qlNgbotexeJ3mXn02AtMoEvoqhbKwG0Aht28XJNGrBp723Olba9ktLfcee+A3x8cbmI+w/PfiyVY4e+C3wGQPjjju04yk/HIK0QGRw0W8QB3340oBNqDH4SAB8QiLRHqOv4sy5zDERYx1E4DLgvlCTTF5lob8gpdU2eYikKSDfu8RVReQkiZZNPqGSKIVL4NxZLPuhGSlqR0oOzIiFqTRApYd0ULCosgtML4wQxVkSlsAaQUkhao7AwXsIKxiSMwYoipRAQHcTIiCeJzR8RAyaKS68gV3h3N3hgexsSZQuzYomAGDhFGDfAQ3x52TAGKQZbQw8H8DgRJAaLoJh5GIfCctLTC4tyX8dbpbOGlKQPGFW/bl4pQ7P3Pwggzbdl8LwX) format('woff2');}
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
+    .t-primary { fill: #1E0B0C; }
+    .t-secondary { fill: #7A5E5A; }
+    .t-accent { fill: #E1141A; }
+    .t-strong { font-weight: 700; }
+    .sq { shape-rendering: geometricPrecision; }
+
+    .proj-in {
+      animation: projFade 11s ease-in-out infinite;
+    }
+    .proj-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: projPop 11s ease-in-out infinite;
+    }
+    @keyframes projFade {
+      0%, 2% { opacity: 0; transform: translateY(5px); }
+      14%, 85% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; transform: translateY(5px); }
+    }
+    @keyframes projPop {
+      0%, 2% { opacity: 0; transform: scale(0.3); }
+      12%, 85% { opacity: 1; transform: scale(1); }
+      95%, 100% { opacity: 0; transform: scale(0.3); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="628" height="206" rx="16" ry="16"/>
+    <rect class="sq proj-sq" x="600" y="26" width="9" height="9" rx="2" fill="#9A0B10" style="animation-delay:0.00s"/>
+    <rect class="sq proj-sq" x="587" y="26" width="9" height="9" rx="2" fill="#E1141A" style="animation-delay:0.09s"/>
+    <rect class="sq proj-sq" x="574" y="26" width="9" height="9" rx="2" fill="#F08A80" style="animation-delay:0.18s"/>
+    <rect class="sq proj-sq" x="561" y="26" width="9" height="9" rx="2" fill="#F7C6BF" style="animation-delay:0.27s"/>
+  <g class="proj-in" style="animation-delay:0.06s">
+    <text x="30" y="42" font-size="20" class="t-primary t-strong">BizPilot</text>
+  </g>
+  <g class="proj-in" style="animation-delay:0.16s">
+    <text x="30" y="80" font-size="14.5" class="t-secondary">An AI business assistant for small retail shops</text>
+  </g>
+  <line x1="30" y1="136" x2="600" y2="136" stroke="#EAD3CC" stroke-width="1"/>
+  <g class="proj-in" style="animation-delay:0.24s">
+    <rect x="30" y="159" width="11" height="11" rx="2.5" fill="#3178C6"/>
+    <text x="48" y="169" font-size="13" class="t-primary">TypeScript</text>
+  </g>
+  <g class="proj-in" style="animation-delay:0.28s">
+    <rect x="140" y="152" width="72" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+    <text x="150" y="169" font-size="12" class="t-secondary">Next.js</text>
+  </g>
+  <g class="proj-in" style="animation-delay:0.38s">
+    <rect x="220" y="152" width="79" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+    <text x="230" y="169" font-size="12" class="t-secondary">Supabase</text>
+  </g>
+  <g class="proj-in" style="animation-delay:0.48s">
+    <rect x="307" y="152" width="35" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+    <text x="317" y="169" font-size="12" class="t-secondary">AI</text>
+  </g>
+</svg>
