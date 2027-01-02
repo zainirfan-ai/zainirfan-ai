@@ -437,6 +437,7 @@
     <rect class="sq cal-sq" x="924.4" y="148.1" width="13.5" height="13.5" rx="3" fill="#F1E2DD" style="animation-delay:1.08s"/>
     <rect class="sq cal-sq" x="924.4" y="164.8" width="13.5" height="13.5" rx="3" fill="#F1E2DD" style="animation-delay:1.08s"/>
     <rect class="sq cal-sq" x="924.4" y="181.5" width="13.5" height="13.5" rx="3" fill="#F08A80" style="animation-delay:1.08s"/>
+    <rect class="sq cal-sq" x="924.4" y="198.2" width="13.5" height="13.5" rx="3" fill="#F1E2DD" style="animation-delay:1.08s"/>
   </g>
 
   <!-- Divider -->
@@ -446,7 +447,7 @@
   <g transform="translate(966, 84)">
     <text x="0" y="0" font-size="12" class="t-secondary">TOTAL CONTRIBUTIONS</text>
     <text x="0" y="30" font-size="28" class="t-primary t-strong">43</text>
-    <text x="0" y="48" font-size="11.5" class="t-secondary">Dec 28, 2025 – Jan 1, 2027</text>
+    <text x="0" y="48" font-size="11.5" class="t-secondary">Dec 28, 2025 – Jan 2, 2027</text>
 
     <text x="0" y="86" font-size="12" class="t-secondary">CURRENT STREAK</text>
     <text x="0" y="114" font-size="26" fill="#E1141A" class="t-strong">1 day</text>
